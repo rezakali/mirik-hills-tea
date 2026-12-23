@@ -419,3 +419,6 @@ p { margin: 0 0 1em; }
 .top b, .band .small-caps, .band .orn, .flush-card .when, .flush-card dt { color: #EFD9A4; }
 .flush-card { background: rgba(0, 0, 0, .14); border-color: rgba(237, 230, 210, .3); }
 .flush-card p.ftext { color: #F2EBD8; }
+
+/* No sideways panning on phones (23 Dec 2026): clip, unlike hidden, keeps sticky headers working. */
+html { overflow-x: clip; }
