@@ -422,3 +422,4 @@ p { margin: 0 0 1em; }
 
 /* No sideways panning on phones (23 Dec 2026): clip, unlike hidden, keeps sticky headers working. */
 html { overflow-x: clip; }
+@media (max-width: 360px) { .head-in { gap: 8px; } .logo svg { width: 150px; } }
